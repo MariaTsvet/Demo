@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Menu?>
+<?import javafx.scene.control.MenuBar?>
+<?import javafx.scene.control.MenuItem?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox prefHeight="439.0" prefWidth="873.0" spacing="20.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="nntc.tsvetkova.isip.demotsvetkova.DesktopController">
+    <padding>
+        <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+    </padding>
+    <MenuBar>
+        <menus>
+            <Menu mnemonicParsing="true" text="Файл">
+                <items>
+                    <MenuItem accelerator="Ctrl+P" mnemonicParsing="true" onAction="#showLoginWindow" text="_Подключение к СУБД" />
+                    <MenuItem accelerator="Ctrl+X" mnemonicParsing="true" onAction="#handleMenuClose" text="_Закрыть" />
+                </items>
+            </Menu>
+            <Menu mnemonicParsing="true" text="Справочники и заказы">
+                <items>
+                    <MenuItem accelerator="Ctrl+P" mnemonicParsing="true" onAction="#showProductsWindow" text="Товары" />
+                    <MenuItem accelerator="Ctrl+C" mnemonicParsing="true" onAction="#showCustomersWindow" text="Покупатели" />
+                    <MenuItem accelerator="Ctrl+O" mnemonicParsing="true" onAction="#showOrdersWindow" text="Заказы" />
+                </items>
+            </Menu>
+            <Menu mnemonicParsing="true" text="Справка">
+                <items>
+                    <MenuItem accelerator="F1" mnemonicParsing="true" onAction="#showinfoWindow" text="О программе" />
+                </items>
+            </Menu>
+        </menus>
+    </MenuBar>
+</VBox>
